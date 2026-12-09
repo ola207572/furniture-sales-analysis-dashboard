@@ -1,31 +1,129 @@
-# Furniture Sales Dashboard (Excel)
+# 🪑 Furniture Sales Analysis & Dashboard
 
-An interactive Excel dashboard that analyses furniture sales orders.
+## 📌 Project Overview
 
-![Dashboard](dashboard.png)
+This project focuses on analysing furniture sales data using Microsoft Excel to identify sales trends, evaluate profitability, understand product performance, and generate actionable business insights.
 
-## About the project
-This project looks at furniture sales data to see how the business is doing
-across time, regions, and product types.
+The project uses PivotTables, Key Performance Indicators (KPIs), and interactive dashboard visualisations to transform raw sales data into meaningful business information.
 
-## Dataset
-- About 2,100 orders
-- Columns include: Order Date, Ship Mode, Segment, Region, State,
-  Category, Sub-Category, Sales, Quantity, Discount, Profit
+## 🎯 Project Objectives
 
-## What I did
-- Cleaned and prepared the data
-- Added helper columns: Year, Quarter, Month Name, Week of Year, Shipping Duration
-- Built Pivot Tables to summarise Sales, Profit and Quantity
-- Created Key Performance Indicators (current year vs previous year, YOY %)
-- Built a dashboard with charts and slicers
+- Analyse overall sales and profit performance.
+- Identify sales trends across different years and months.
+- Evaluate product category performance.
+- Examine sales performance across different states.
+- Analyse shipping modes and delivery duration.
+- Identify areas of poor profitability and opportunities for improvement.
 
-## Tools
-Microsoft Excel (Pivot Tables, Pivot Charts, Slicers)
+## 🛠️ Tools & Technologies
 
-## Key insights
-- (Write 2-3 things you found, for example which sub-category earns the most profit)
+- Microsoft Excel
+- PivotTables
+- Excel Charts
+- KPI Analysis
+- Data Analysis and Visualisation
 
-## Author
+## 📊 Dataset Information
+
+The workbook contains 2,121 sales records and 24 columns.
+
+Key variables include:
+
+- Order ID
+- Order Date
+- Ship Date
+- Ship Mode
+- Customer ID
+- Customer Name
+- Segment
+- Country
+- City
+- State
+- Region
+- Product ID
+- Category
+- Sub-Category
+- Product Name
+- Sales
+- Quantity
+- Discount
+- Profit
+- Year
+- Quarter
+- Month Name
+- Week of Year
+- Duration
+
+## 📈 Key Performance Indicators (KPIs)
+
+The workbook's PivotTables report the following overall figures:
+
+| Metric | Value |
+|---|---:|
+| Total Sales | $64,209.05 |
+| Total Profit | $342.13 |
+| Total Quantity | 723 |
+
+## 🔍 Analysis Performed
+
+### 1. Yearly Sales Analysis
+Examined sales, profit, and quantity across 2014–2017.
+
+### 2. Monthly Sales Analysis
+Evaluated monthly sales patterns to identify high-performing months.
+
+### 3. Product Category Analysis
+Compared sales performance across:
+- Bookcases
+- Chairs
+- Furnishings
+- Tables
+
+### 4. Geographical Analysis
+Examined sales performance across different states and cities.
+
+### 5. Shipping Analysis
+Investigated shipping modes and delivery duration.
+
+## 💡 Key Findings
+
+- Total recorded sales amounted to $64,209.05.
+- Total profit was $342.13, indicating a relatively small overall profit compared with sales.
+- Chairs recorded the highest sales among the four product categories, at approximately $23,505.23.
+- November recorded the highest monthly sales, approximately $12,277.73.
+- 2017 recorded the highest annual sales among the four years, approximately $17,819.92.
+- The business recorded a negative profit in 2014 and 2016, highlighting the importance of investigating profitability.
+
+## 📊 Dashboard Features
+
+The Excel dashboard contains five charts and supporting PivotTables.
+
+It provides visual analysis of sales trends, product categories, geographical performance, and other business performance indicators.
+
+## 💼 Business Recommendations
+
+1. Investigate the causes of losses in unprofitable periods.
+2. Review discount strategies to protect profit margins.
+3. Monitor high-performing product categories.
+4. Investigate monthly sales patterns for better inventory planning.
+5. Evaluate shipping performance to identify delivery improvement opportunities.
+
+## 📚 Skills Demonstrated
+
+- Data Analysis
+- Microsoft Excel
+- PivotTable Analysis
+- KPI Development
+- Data Visualisation
+- Business Intelligence
+- Business Insight Communication
+
+## 👨‍💻 Author
 Najeemdeen Usein Oladimeji
 [LinkedIn](https://linkedin.com/in/najeemdeen-usein-oladimeji-580aa5308)
+
+**Data Analyst Portfolio Project**
+
+This project demonstrates practical application of Microsoft Excel for business data analysis and dashboard development.
+
+This is a learning and portfolio project. Figures are based on the PivotTables in the submitted workbook.
